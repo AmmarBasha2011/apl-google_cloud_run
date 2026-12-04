@@ -1,6 +1,6 @@
 {
   "name": "google_cloud_run",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة google_cloud_run للغة APL",
   "description": "جوجل كلاود رن. كلمات عربية للغة APL تلف حزمة google.cloud.run_v2.",
   "entry": "google_cloud_run_funcs.py",
